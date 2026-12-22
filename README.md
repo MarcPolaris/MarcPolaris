@@ -1,6 +1,6 @@
-# Hi there, 我是北辰 👋
+<h1 align="center">Hi there, 我是北辰 👋</h1>
 
-**家庭自建服务玩家 · 把家里的设备都接进 Home Assistant**
+<p align="center"><b>家庭自建服务玩家 · 把家里的设备都接进 Home Assistant</b></p>
 
 ---
 
