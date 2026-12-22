@@ -30,5 +30,3 @@
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=MarcPolaris&show_icons=true&theme=radical&hide_border=true)](https://github.com/MarcPolaris)
 
 [![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MarcPolaris&layout=compact&hide_border=true)](https://github.com/MarcPolaris)
-
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=MarcPolaris&theme=github-compact&hide_border=true)](https://github.com/MarcPolaris)
