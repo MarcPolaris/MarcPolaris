@@ -21,7 +21,7 @@
 | 项目 | 简介 | 技术栈 | Stars |
 |---|---|---|---|
 | [**SiriVision-Switch**](https://github.com/MarcPolaris/SiriVision-Switch) | 希力威视 Web 网管交换机的 HA 集成：逐端口开关与速率调节、流量统计、VLAN/聚合/IGMP 配置快照。<br>*HA integration for SiriVision managed switches: per-port control, traffic stats, VLAN/aggregate/IGMP snapshots.* | `Python` `Home Assistant` | ![Stars](https://img.shields.io/github/stars/MarcPolaris/SiriVision-Switch?style=flat-square&color=yellow) |
-| [**Zenong-Water**](https://github.com/MarcPolaris/Zenong-Water) | 泽农供水的 HA 集成：账户余额、抄表读数、日/月/年用量与水费统计，支持 HACS 安装。<br>*HA integration for Zenong Water: balance, meter readings, daily/monthly/yearly usage & cost, HACS ready.* | `Python` `HACS` | ![Stars](https://img.shields.io/github/stars/MarcPolaris/Zenong-Water?style=flat-square&color=yellow) |
+| [**Bemfa-WeChat**](https://github.com/MarcPolaris/Bemfa-WeChat) | 巴法云微信通知的 HA 集成：设备预警（wechatAlert）与设备提醒（wechatWarn）两种接口，每个条目独立一个微信渠道，可添加多个条目。<br>*HA custom integration for Bemfa WeChat notifications: alert and warn APIs, one WeChat channel per entry.* | `Python` `Home Assistant` | ![Stars](https://img.shields.io/github/stars/MarcPolaris/Bemfa-WeChat?style=flat-square&color=yellow) |
 
 ---
 
